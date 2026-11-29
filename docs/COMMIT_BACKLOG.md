@@ -23,7 +23,7 @@ binary deliverables only: `.docx`, `.pdf`, `.pptx`, `.xlsx`. There is no code an
 
 ## Queue
 
-- [ ] **B1 — Expand `README.md`.** Today it is a four-row file table. Add: the one-paragraph
+- [x] **B1 — Expand `README.md`.** Today it is a four-row file table. Add: the one-paragraph
       venture summary (drone-based cold-chain delivery of blood, anti-snake venom and drugs in
       Karnataka, hub-and-spoke from district hospitals), the report's 12 sections and page numbers
       (report PDF is 32 pages, Presenter Guide 20), the 11-slide deck (note: the title says 10-slide
@@ -57,3 +57,4 @@ binary deliverables only: `.docx`, `.pdf`, `.pptx`, `.xlsx`. There is no code an
 ## Log
 
 2026-11-03 - audit - docs: add commit backlog for skypulse-aat
+2026-11-29 - B1 - docs: expand README with venture summary, report/deck/guide structure and headline figures

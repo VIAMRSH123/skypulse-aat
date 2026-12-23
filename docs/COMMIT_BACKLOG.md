@@ -29,7 +29,7 @@ binary deliverables only: `.docx`, `.pdf`, `.pptx`, `.xlsx`. There is no code an
       (report PDF is 32 pages, Presenter Guide 20), the 11-slide deck (note: the title says 10-slide
       but `ppt/slides/` holds 11 slides), and the headline financial figures taken verbatim from
       slide 10 of the deck. Say which file to open for which purpose.
-- [ ] **B2 — Placeholder inventory (document only, do not fill).** The deliverables still contain
+- [x] **B2 — Placeholder inventory (document only, do not fill).** The deliverables still contain
       template text: `AAAA`/`BBBB`/`CCCC`/`DDDD` and `1BM23CSxxx` in the report (10 matches in the
       PDF), `Name  USN` on slide 1 and `CEO: AAAA`/`CTO: BBBB` etc. on slide 8, and `Member 1–4` in the
       Presenter Guide. Record the exact locations in a short `docs/PLACEHOLDERS.md` so VB can replace
@@ -58,3 +58,4 @@ binary deliverables only: `.docx`, `.pdf`, `.pptx`, `.xlsx`. There is no code an
 
 2026-11-03 - audit - docs: add commit backlog for skypulse-aat
 2026-11-29 - B1 - docs: expand README with venture summary, report/deck/guide structure and headline figures
+2026-12-23 - B2 - docs: inventory template placeholders left in the deliverables

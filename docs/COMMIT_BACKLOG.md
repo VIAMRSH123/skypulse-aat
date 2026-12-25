@@ -34,7 +34,7 @@ binary deliverables only: `.docx`, `.pdf`, `.pptx`, `.xlsx`. There is no code an
       PDF), `Name  USN` on slide 1 and `CEO: AAAA`/`CTO: BBBB` etc. on slide 8, and `Member 1–4` in the
       Presenter Guide. Record the exact locations in a short `docs/PLACEHOLDERS.md` so VB can replace
       them in the source files. Do not edit the deliverables.
-- [ ] **B3 — Financial model guide, `docs/FINANCIAL_MODEL.md`.** The workbook has 9 sheets
+- [x] **B3 — Financial model guide, `docs/FINANCIAL_MODEL.md`.** The workbook has 9 sheets
       (Assumptions, Revenue, Costs & Capex, P&L, Cash Flow, Investment Analysis, Balance Sheet,
       Sources & Uses, Sources) and ~390 live formulas on the calculation sheets. Describe each sheet's
       purpose and which inputs on `Assumptions` drive it. Verify by reading the cells (openpyxl), not
@@ -59,3 +59,4 @@ binary deliverables only: `.docx`, `.pdf`, `.pptx`, `.xlsx`. There is no code an
 2026-11-03 - audit - docs: add commit backlog for skypulse-aat
 2026-11-29 - B1 - docs: expand README with venture summary, report/deck/guide structure and headline figures
 2026-12-23 - B2 - docs: inventory template placeholders left in the deliverables
+2026-12-25 - B3 - docs: add financial model guide from verified workbook formulas
